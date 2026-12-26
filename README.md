@@ -14,3 +14,12 @@
 ## 其他作品
 
 - **[GameSave Go](https://github.com/lyx5710317/gamesave-go)** · Windows 游戏存档备份、恢复和同步工具。
+
+## 阅读应用的 Star 趋势
+
+<a href="https://www.star-history.com/?repos=lyx5710317%2Fzlibrary-no-public%2Clyx5710317%2FCalibreno&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lyx5710317/zlibrary-no-public,lyx5710317/Calibreno&amp;type=date&amp;theme=dark&amp;legend=top-left">
+    <img alt="ZlibraryNo 与 Calibreno 的 GitHub Star 增长趋势对比" src="https://api.star-history.com/chart?repos=lyx5710317/zlibrary-no-public,lyx5710317/Calibreno&amp;type=date&amp;legend=top-left" width="100%">
+  </picture>
+</a>
